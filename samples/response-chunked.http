@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Content-Type: text/plain; charset=utf-8
+Set-Cookie: session=abc123
+Set-Cookie: theme=dark
+Transfer-Encoding: chunked
+
+4
+Wiki
+5
+pedia
+E
+ in
+
+chunks.
+0
+X-Checksum: 42
+

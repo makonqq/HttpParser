@@ -1,0 +1,6 @@
+GET /index.html?page=2 HTTP/1.1
+Host: example.com
+user-agent: curl/8.5.0
+ACCEPT: text/html
+Accept: application/json
+
